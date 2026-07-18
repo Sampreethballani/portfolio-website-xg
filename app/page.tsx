@@ -2,6 +2,7 @@ import { SiteNav } from '@/components/site-nav'
 import { Hero } from '@/components/hero'
 import { About } from '@/components/about'
 import { Skills } from '@/components/skills'
+import { Certifications } from '@/components/certifications'
 import { FeaturedProject } from '@/components/featured-project'
 import { GithubActivity } from '@/components/github-activity'
 import { Contact } from '@/components/contact'
@@ -13,6 +14,7 @@ export default function Page() {
       <Hero />
       <About />
       <Skills />
+      <Certifications />
       <FeaturedProject />
       <GithubActivity />
       <Contact />

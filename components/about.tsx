@@ -19,6 +19,12 @@ export function About() {
             <span className="text-gradient">#0to100xEngineer</span>.
           </p>
         </ScrollReveal>
+        <ScrollReveal delay={200}>
+          <div className="mt-8 inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm text-muted-foreground">
+            <span className="font-heading font-semibold text-gradient">8.24</span>
+            <span>CGPA</span>
+          </div>
+        </ScrollReveal>
       </div>
     </section>
   )
