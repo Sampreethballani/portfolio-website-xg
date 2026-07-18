@@ -214,11 +214,11 @@ export function Hero() {
               }}
             >
               <img
-                src="/images/portrait.png"
+                src="/images/portrait.jpg"
                 alt="Portrait of Sampreeth Ballani"
                 width={340}
                 height={340}
-                className="h-56 w-56 rounded-full object-cover sm:h-72 sm:w-72 lg:h-80 lg:w-80"
+                className="h-56 w-56 rounded-full object-cover object-top sm:h-72 sm:w-72 lg:h-80 lg:w-80"
                 style={{ backgroundColor: 'var(--surface)' }}
               />
             </div>
